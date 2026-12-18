@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1030">
+  <title>Kamnaa ♥ 24</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%9D%84%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- shared svg gradients used by the earring drawings -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#fff1b8"/><stop offset=".45" stop-color="#f2b84b"/><stop offset="1" stop-color="#b9791c"/>
+      </linearGradient>
+      <linearGradient id="gSilver" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#c9d4e6"/><stop offset="1" stop-color="#8b98b3"/>
+      </linearGradient>
+      <linearGradient id="gRose" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#ffe0e6"/><stop offset=".5" stop-color="#f4a4b4"/><stop offset="1" stop-color="#c8647c"/>
+      </linearGradient>
+      <radialGradient id="gPearl" cx=".35" cy=".3" r=".8">
+        <stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#f1e9e4"/><stop offset="1" stop-color="#cdbfba"/>
+      </radialGradient>
+      <radialGradient id="gRuby" cx=".35" cy=".3" r=".9">
+        <stop offset="0" stop-color="#ff9aa8"/><stop offset=".55" stop-color="#d81f45"/><stop offset="1" stop-color="#7b0a24"/>
+      </radialGradient>
+      <linearGradient id="gIce" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#bfe6ff"/><stop offset="1" stop-color="#6aa9e0"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <canvas id="bg"></canvas>
+  <div id="stage"></div>
+
+  <div id="captions"><span id="caption-text"></span></div>
+  <div id="chapter-title"><div class="ct-main"></div><div class="ct-sub"></div></div>
+  <div id="hint-pill"></div>
+
+  <!-- welcome -->
+  <section id="welcome" class="overlay">
+    <div class="welcome-box">
+      <p class="eyebrow" id="welcome-eyebrow">a winter story</p>
+      <h1 id="welcome-title">Kamnaa</h1>
+      <p id="welcome-sub" class="sub">A little winter story, made only for you</p>
+      <button id="enter-btn" class="btn btn-glow btn-lg">Begin ♥</button>
+      <p class="tiny" id="welcome-tiny"></p>
+    </div>
+  </section>
+
+  <!-- end card -->
+  <section id="end-card" class="overlay hidden">
+    <div class="welcome-box">
+      <p class="eyebrow" id="end-date"></p>
+      <h1 id="end-title">Kamnaa</h1>
+      <p class="sub" id="end-sub"></p>
+      <p class="tiny" id="end-note"></p>
+      <button id="replay-btn" class="btn btn-outline-light btn-sm mt-3">Watch again</button>
+    </div>
+  </section>
+
+  <!-- HUD -->
+  <div id="hud">
+    <div id="clock" title="story time"><span id="clock-time">9:00 PM</span><span id="clock-date">18 Dec</span></div>
+    <button id="mute-btn" title="Sound" aria-label="Sound">🔊</button>
+    <button id="fs-btn" title="Full screen" aria-label="Full screen">⛶</button>
+  </div>
+  <div id="progress"><div id="progress-bar"></div></div>
+
+  <div id="fade"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="/js/util.js"></script>
+  <script src="/js/audio.js"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/fx.js"></script>
+  <script src="/js/earrings.js"></script>
+  <script src="/js/bg.js"></script>
+  <script src="/js/ch_window.js"></script>
+  <script src="/js/ch_night.js"></script>
+  <script src="/js/ch_snow.js"></script>
+  <script src="/js/ch_childhood.js"></script>
+  <script src="/js/ch_memories.js"></script>
+  <script src="/js/ch_stars.js"></script>
+  <script src="/js/ch_earrings.js"></script>
+  <script src="/js/ch_lantern.js"></script>
+  <script src="/js/ch_letter.js"></script>
+  <script src="/js/ch_gifts.js"></script>
+  <script src="/js/ch_midnight.js"></script>
+  <script src="/js/ch_cake.js"></script>
+  <script src="/js/ch_finale.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>
