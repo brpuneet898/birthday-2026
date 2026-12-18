@@ -1,4 +1,4 @@
-"""Kamnaa - Turning 24  |  FastAPI backend.
+"""Kamnaa and Puneet - Happy 24th  |  FastAPI backend.
 
 Run from the project root:
     uvicorn backend.main:app --reload
@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 FRONTEND = ROOT / "frontend"
 STORY_FILE = Path(__file__).resolve().parent / "story.json"
 
-app = FastAPI(title="Kamnaa - Turning 24", docs_url=None, redoc_url=None)
+app = FastAPI(title="Kamnaa and Puneet - Happy 24th", docs_url=None, redoc_url=None)
 
 
 @app.get("/api/health")

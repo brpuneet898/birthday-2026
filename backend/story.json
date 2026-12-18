@@ -1,10 +1,10 @@
 {
   "title": "Kamnaa",
-  "subtitle": "A little winter story, made only for you",
+  "subtitle": "our first birthday together · made by Puneet, only for you",
   "welcome": {
-    "eyebrow": "a winter story for the 19th of December",
+    "eyebrow": "a love story for the 19th of December",
     "button": "Begin ♥",
-    "tiny": "Best on a laptop, full screen, with headphones 🎧 · about 25 minutes · keep something warm to drink nearby"
+    "tiny": "Best on a laptop, full screen, with headphones 🎧 · about 25 minutes · come sit somewhere warm, with something warm to drink"
   },
 
   "chapters": {
@@ -15,111 +15,143 @@
       "hint": "Wipe the frosted glass with your finger (or mouse)",
       "captions": [
         { "at": 2,  "text": "It's cold tonight." },
-        { "at": 8,  "text": "The kind of cold that fogs up every window and makes everyone want to be somewhere warm." },
-        { "at": 17, "text": "Go on, wipe the glass. Something is out there." }
+        { "at": 8,  "text": "The kind of cold that fogs up every window and makes everyone want to be next to someone warm." },
+        { "at": 17, "text": "I know exactly who I'd like to be next to. Go on, wipe the glass. Something is out there for you." }
       ],
-      "cleared": "There. Much better."
+      "cleared": "There. Now you can see our winter."
     },
 
     "night": {
-      "title": "Snow, Stars and a Slow December",
+      "title": "Once Upon a Winter",
       "sub": "",
       "duration": 150,
+      "dateAt": 10,
       "captions": [
-        { "at": 1,   "text": "December has a way of slowing the whole world down." },
-        { "at": 10,  "text": "The streets go quiet. The lights turn golden. Everyone walks a little closer to the people they love." },
-        { "at": 22,  "text": "And tonight is the last night of being twenty-three." },
-        { "at": 32,  "text": "Somewhere, a clock is already leaning towards midnight." },
-        { "at": 43,  "text": "The snow has been falling all evening, as if it knew." },
-        { "at": 54,  "text": "Some people arrive in the world and the whole winter softens around them." },
-        { "at": 66,  "text": "On the 19th of December, in 2002, one of them did." },
-        { "at": 79,  "text": "Nobody wrote it in the stars. But if you had asked the stars, they would have agreed." },
-        { "at": 93,  "text": "So here is a small winter, built just for tonight." },
-        { "at": 105, "text": "Some snow. Some stars. A few little games. A few things worth smiling about." },
-        { "at": 118, "text": "Pull your blanket closer. Let's begin." },
-        { "at": 132, "text": "First, the sky has a few things to give you. See if you can catch them." }
+        { "at": 1,   "text": "Once upon a winter, there was a girl." },
+        { "at": 9,   "text": "On the 19th of December, in 2002, the world got a little warmer. Nobody noticed yet." },
+        { "at": 21,  "text": "She grew up with a smile that could fix a bad day, and a weakness for tiny, sparkly things." },
+        { "at": 33,  "text": "And somewhere else, there was a boy. Quite ordinary. Clumsy with words. Quietly waiting for something he couldn't name." },
+        { "at": 46,  "text": "Two stories, running side by side, like two snowflakes falling from the same cloud." },
+        { "at": 58,  "text": "Neither knew the other was out there. Neither knew the sky was already arranging things." },
+        { "at": 70,  "text": "Then one day, the universe did what it does best when nobody is watching." },
+        { "at": 80,  "text": "It made two roads meet." },
+        { "at": 90,  "text": "The boy was me. And the girl, my love, is you." },
+        { "at": 102, "text": "Tonight is the last night of you being twenty-three, and the very first time I get to celebrate you as mine." },
+        { "at": 115, "text": "So I built you a small winter. Some snow, some stars, a few games, a few memories. All of it from me, all of it for you." },
+        { "at": 129, "text": "Pull your blanket closer. Or pull me closer. Let's begin." },
+        { "at": 141, "text": "First, the sky has a few things to give you. See if you can catch them." }
       ]
     },
 
     "snow": {
-      "title": "Twenty-Four Wishes",
-      "sub": "one for every winter",
-      "hint": "Tap the glowing snowflakes to catch the wishes they carry",
-      "intro": "Each snowflake is carrying a wish. Twenty-four of them. Be gentle, they melt easily.",
-      "done": "Twenty-four wishes, all yours. Keep them somewhere warm.",
-      "wishes": [
-        "May your mornings be slow, sunny and alarm-free.",
-        "May your favourite drink always be exactly the right temperature.",
-        "May every road you take end in a pretty view.",
-        "May you never run out of reasons to smile.",
-        "May the people you miss call you tonight.",
-        "May you always find your other earring.",
-        "May deadlines be soft and the Wi-Fi be strong.",
-        "May you laugh until your cheeks hurt, at least once a week.",
-        "May good news find you before you go looking for it.",
-        "May you be as kind to yourself as you are to everyone else.",
-        "May every mountain you climb give you a view worth the walk.",
-        "May your bag always have a snack in it.",
-        "May you have all the cozy blankets and none of the cold feet.",
-        "May the little things this year turn out to be the big things.",
-        "May you always be brave enough to begin.",
-        "May your photos always look the way the moment felt.",
-        "May there always be a fluffy rabbit to hug when you need one.",
-        "May your playlists be perfect and your battery never at 1%.",
-        "May this year hold more yeses than maybes.",
-        "May every place you visit remember you fondly.",
-        "May your nights be calm and your dreams be funny.",
-        "May the courage you carry quietly be noticed loudly.",
-        "May this be the year you do exactly what makes you happy.",
-        "And may you always, always be as loved as you are tonight."
+      "title": "Twenty-Four Reasons",
+      "sub": "one for every year of you",
+      "hint": "Tap the glowing snowflakes to catch the reasons they carry",
+      "intro": "Every snowflake tonight carries a reason I love you. Twenty-four of them, one for every year you have been in the world. Catch them gently. They melt easily.",
+      "done": "Twenty-four reasons. I'd need a lot more snow to finish the list.",
+      "reasons": [
+        "Your smile. Everything else in the room quietly stops mattering.",
+        "The way your eyes squeeze shut when you laugh really hard.",
+        "How safe I feel the moment you hold my hand.",
+        "You make ordinary days feel like they were planned just for us.",
+        "Your kisses on my cheek. Secretly my favourite thing in the world.",
+        "You believe in me even on the days I'm busy doubting myself.",
+        "The earrings. Every single one. Please never stop.",
+        "You are gentle with the world, even when the world isn't.",
+        "Your hugs, which fix absolutely everything.",
+        "You make me want to be better, without ever asking me to.",
+        "You are brave in all the quiet ways that matter.",
+        "Because home stopped being a place and started being you.",
+        "The way you say my name.",
+        "Your laugh. I would collect it in jars if I could.",
+        "The way you look at me when you think I'm not looking.",
+        "You turn even the smallest plan into an adventure.",
+        "You listen. Really listen.",
+        "Your hand always finds mine, without even looking.",
+        "Even on your grumpy days, you are still my favourite person.",
+        "You are the first person I want to tell everything to.",
+        "You made winter my favourite season.",
+        "With you, \"someday\" feels very, very close.",
+        "Because you chose me, and I will never stop being amazed by that.",
+        "And because, quite simply, you are you. And I am madly, endlessly yours."
       ]
     },
 
     "childhood": {
-      "title": "Page One",
-      "sub": "once upon a time",
+      "title": "Before Me",
+      "sub": "page one",
       "duration": 108,
       "captions": [
-        { "at": 1,  "text": "Every story has a first page." },
+        { "at": 1,  "text": "Every love story has a first page, long before the lovers meet." },
         { "at": 9,  "text": "This one begins with a very small girl..." },
-        { "at": 17, "text": "...sitting in a very big chair, smiling like she already knew a secret." },
-        { "at": 30, "text": "Look at that smile." },
-        { "at": 38, "text": "Twenty-four winters later, it still does the same thing: it makes whatever room it is in a little warmer." },
-        { "at": 54, "text": "She learned to walk. To talk. To get her way, probably." },
-        { "at": 66, "text": "She grew taller, and braver, and into someone who notices small things and makes them matter." },
-        { "at": 80, "text": "Year by year, a little light switched on. One for every winter." },
-        { "at": 94, "text": "Twenty-four of them now. Look how they glow." }
+        { "at": 17, "text": "...sitting in a very big chair, smiling as if she already knew a secret." },
+        { "at": 30, "text": "I like to imagine the secret was me. (It wasn't, yet. But I like to imagine.)" },
+        { "at": 41, "text": "I wish I could have been there for all of it. The first earrings. The school days. The scraped knees." },
+        { "at": 55, "text": "But I am so grateful to everyone who raised her, and loved her, and made her the girl I fell in love with." },
+        { "at": 68, "text": "She grew taller, and braver, and kinder. Someone who notices small things and makes them matter." },
+        { "at": 82, "text": "Year by year, one more little light switched on in the world. One for every winter." },
+        { "at": 95, "text": "Twenty-four of them now. Look how bright she glows." }
+      ]
+    },
+
+    "meet": {
+      "title": "Meet in the Middle",
+      "sub": "how two roads became one",
+      "hint": "Tap the floating hearts to bring them closer",
+      "intro": [
+        { "at": 1,  "text": "Two people. Two roads. One snowy evening." },
+        { "at": 8,  "text": "Every heart you catch brings them a step closer." }
+      ],
+      "steps": [
+        "A hello.",
+        "A first smile.",
+        "A conversation that did not want to end.",
+        "A nervous little \"I like you\".",
+        "A hand, held for the first time.",
+        "Messages that kept me awake, happily.",
+        "Missing each other.",
+        "Becoming each other's person.",
+        "Choosing each other, again and again.",
+        "And suddenly, there was no distance left."
+      ],
+      "done": [
+        { "at": 1,  "text": "And there they are. Together. Exactly where they were always meant to be." },
+        { "at": 10, "text": "Thank you for walking towards me, Kamnaa. I will walk towards you for the rest of my life." }
       ]
     },
 
     "memories": {
-      "title": "Postcards from Your Years",
-      "sub": "",
+      "title": "Our Little Moments",
+      "sub": "caught on camera",
       "intro": [
-        { "at": 1,  "text": "Somewhere along the way, a few moments got caught on camera." },
+        { "at": 1,  "text": "Some of our moments got caught on camera, and I am so glad they did." },
         { "at": 9,  "text": "I hung them up for you, like fairy lights." },
         { "at": 17, "text": "Take a closer look at each one." }
       ],
-      "hint": "Tap a photo to look closer. See all four to go on.",
+      "hint": "Tap a photo to look closer. See all six to go on.",
       "photos": [
-        { "src": "/img/childhood.jpg", "tag": "Chapter one", "rot": -3, "pos": "50% 25%",
-          "text": "Where the story begins: small, smiling, and in charge of the whole room." },
-        { "src": "/img/24-sep-24.jpg", "tag": "24 Sep 2024", "rot": 2.5, "pos": "50% 38%",
-          "text": "Sunshine, a green-and-white kurta, and that smile caught mid-laugh. Little earrings, of course. Always earrings." },
-        { "src": "/img/12-jun-25.jpg", "tag": "12 Jun 2025", "rot": -2, "pos": "50% 52%",
-          "text": "A tiny woollen cap, a flowery dress, tall pine trees, and a fluffy white rabbit held like a cloud." },
-        { "src": "/img/8-jul-26.jpg", "tag": "8 Jul 2026", "rot": 3, "pos": "50% 45%",
-          "text": "A mountain bridge, a bamboo stick, and a smile that says the climb was worth it. You make steep roads look easy." }
+        { "src": "/img/us-neon.jpg", "tag": "Neon nights", "rot": -3, "pos": "50% 38%",
+          "text": "Pink and purple neon, your eyes shut tight in a smile, and me, completely unable to resist kissing that cheek." },
+        { "src": "/img/us-cheek.jpg", "tag": "Your turn", "rot": 2.5, "pos": "45% 50%",
+          "text": "This time, it was you who stole the kiss. I smiled like a fool afterwards. I still do, every time I look at this." },
+        { "src": "/img/us-kiss.jpg", "tag": "The whole world, quiet", "rot": -2, "pos": "50% 30%",
+          "text": "A mirror, a hallway, no one watching. The whole world went quiet, and it was just us." },
+        { "src": "/img/us-mirror.jpg", "tag": "Mirror, mirror", "rot": 3, "pos": "50% 40%",
+          "text": "You in maroon, me in yellow, holding you like I never plan to let go. Best selfie we ever took." },
+        { "src": "/img/us-smile.jpg", "tag": "Pure joy", "rot": -2.5, "pos": "40% 38%",
+          "text": "That smile. If I could keep only one thing from my whole life, it would be the way you look here." },
+        { "src": "/img/us-red.jpg", "tag": "Just us", "rot": 2, "pos": "25% 40%",
+          "text": "In red, sparkling, with the earrings I love so much. Time stopped. I would happily live in that second forever." }
       ],
       "continue": "Make them a scrapbook ✦",
       "scrapbook": {
-        "title": "twenty-four winters ✦",
+        "title": "Kamnaa ♥ Puneet",
         "duration": 52,
         "captions": [
-          { "at": 1,  "text": "Four pictures. Twenty-four years. A lot of smiling in between." },
-          { "at": 13, "text": "From that chair, to the pine forest, to a mountain bridge." },
-          { "at": 26, "text": "You are always walking towards somewhere beautiful, and somehow you carry the beautiful with you." },
-          { "at": 40, "text": "There are many more pages left in this book." }
+          { "at": 1,  "text": "Six photos. A hundred feelings." },
+          { "at": 13, "text": "I look at these and see the best parts of my life, and every one of them has you in it." },
+          { "at": 26, "text": "No filter makes us look this good. It's just love." },
+          { "at": 40, "text": "And this is only the beginning of our album." }
         ]
       }
     },
@@ -129,44 +161,42 @@
       "sub": "",
       "intro": [
         { "at": 1,  "text": "The sky is clear tonight, and the stars have been practising something for you." },
-        { "at": 9,  "text": "Join them one by one, in order, and see what they were drawing." }
+        { "at": 9,  "text": "Join them one by one, in order, and see what they have been trying to say." }
       ],
       "hint": "Tap the glowing numbered star to draw the next line",
       "puzzles": [
-        { "name": "heart", "done": "A heart. Warm in every kind of weather." },
-        { "name": "K",     "done": "Your initial, written across the sky by someone who knows it by heart." },
-        { "name": "24",    "done": "Tonight's number. It suits you." }
+        { "name": "heart", "done": "A heart. It's mine to give, and it already has your name on it." },
+        { "name": "K",     "done": "K. For Kamnaa. The best letter in the whole alphabet." },
+        { "name": "P",     "done": "And P, right next to it. Exactly where it belongs." },
+        { "name": "inf",   "done": "Infinity. That is roughly how long I would like this to last." }
       ],
       "end": [
-        { "at": 0,  "text": "Look, a shooting star. Quick, make a wish." }
+        { "at": 0,  "text": "Look, a shooting star. Quick, make a wish. (I already know mine.)" }
       ]
     },
 
-    "earrings": {
-      "title": "The Earring Box",
+    "pairs": {
+      "title": "Match Our Moments",
       "sub": "",
       "intro": [
-        { "at": 1,  "text": "Every girl has a few small obsessions." },
-        { "at": 8,  "text": "Yours sparkle." },
-        { "at": 14, "text": "A pair for every mood. Every outfit. Every sky." },
-        { "at": 22, "text": "And somehow, one is always missing, hiding under the bed." },
-        { "at": 31, "text": "Tonight, let's find all the pairs." }
+        { "at": 1,  "text": "Every moment with you is worth saving twice." },
+        { "at": 9,  "text": "So I put all of ours in a little box, and I made a game of them." },
+        { "at": 19, "text": "Watch them float out, one by one." },
+        { "at": 28, "text": "Now, find the pairs." }
       ],
-      "hint": "Flip two cards at a time and find the earrings that match",
+      "hint": "Flip two cards at a time and find the matching moments",
       "names": {
-        "jhumka": "Golden jhumkas",
-        "pearl": "Pearl drops",
-        "hoop": "Silver hoops",
-        "star": "Star studs",
-        "moon": "Moon & star dangles",
-        "flower": "Little flowers",
-        "snow": "Snowflake drops",
-        "heart": "Ruby hearts"
+        "us-neon": "Neon glow",
+        "us-cheek": "Your sweet kiss",
+        "us-kiss": "Time stood still",
+        "us-mirror": "Mirror us",
+        "us-smile": "Pure joy",
+        "us-red": "Sparkle and red"
       },
-      "done": "Every pair found. Not a single one lost, this time.",
+      "done": "Every moment matched. Just like us.",
       "after": [
-        { "at": 0,  "text": "And a little bird tells me there will be a lot more of these coming your way." },
-        { "at": 9,  "text": "A lot. Really." }
+        { "at": 0,  "text": "Some things are simply meant to be a pair." },
+        { "at": 8,  "text": "Like earrings. Like moments. Like us." }
       ]
     },
 
@@ -175,17 +205,17 @@
       "sub": "",
       "intro": [
         { "at": 1,  "text": "Down by the frozen lake, the lanterns have started to rise." },
-        { "at": 9,  "text": "Each of those little lights is someone wishing you well." },
-        { "at": 18, "text": "Now it's your turn. Write a wish for your twenty-fourth year." }
+        { "at": 9,  "text": "Each of those little lights carries a wish for the two of us." },
+        { "at": 18, "text": "Now it's your turn. Write a wish for your twenty-fourth year, or for us." }
       ],
       "prompt": "Type a wish. It will rise into the sky and stay there. (It is never saved or sent anywhere.)",
-      "placeholder": "I wish...",
+      "placeholder": "I wish for us...",
       "send": "Send it up ♥",
       "more": "Send another",
       "next": "Continue",
       "after": [
         { "at": 1,  "text": "There it goes, up with all the others." },
-        { "at": 9,  "text": "Wishes said out loud to the sky have a funny habit of coming true." }
+        { "at": 9,  "text": "I'm sending one up tonight too. I won't tell you what it says, but it has your name on it." }
       ]
     },
 
@@ -193,18 +223,20 @@
       "title": "A Letter",
       "sub": "",
       "intro": [
-        { "at": 1, "text": "By candlelight, a few words." }
+        { "at": 1, "text": "By candlelight, a few words, from my heart to yours." }
       ],
       "paragraphs": [
-        "Dear Kamnaa,",
-        "Happy (almost) birthday.",
-        "I wanted to give you something that felt like you: quiet, warm, a little bit sparkly, and best enjoyed with a blanket. So I built you a small winter.",
-        "You're turning twenty-four, and I keep thinking that some people don't just have birthdays, they have seasons. They change the weather in a room. You walk in, and the cold simply forgets itself.",
-        "I hope this year is gentle with you. I hope it gives you mountains to climb and soft places to land afterwards. I hope you keep losing one earring and finding two. I hope you laugh at least once a day, until it's embarrassing.",
-        "And on the days that feel too cold, I hope you remember that someone is quietly, very glad that you exist.",
-        "There is still a little more to this story. A few surprises are on their way to you, so keep an eye on the door.",
-        "Happy birthday, Kamnaa.",
-        "Always a little warmer around you,\nin every season ♥"
+        "My dearest Kamnaa,",
+        "Happy (almost) birthday, my love.",
+        "This is our first birthday together, and I wanted to give you something that felt like you: warm, sparkly, a little bit magical, and best enjoyed under a blanket. So I built you a small winter. I hope it made you smile at least once.",
+        "I'm not always good with words. But with you, I never have to be perfect. You understand me even in my silences.",
+        "Before you, I didn't know a person could feel like home. And now home is wherever you are: your hand in mine, your head on my shoulder, your laugh in the next room.",
+        "You are the first person I want to tell good news to, and the first one I reach for on bad days. My best friend. My peace. My favourite person in the whole world.",
+        "I promise to hold your hand through every winter. To make you laugh on the days you forget how. To buy you far too many earrings, and to never, ever get tired of your kisses on my cheek.",
+        "You are turning twenty-four. I hope this year gives you everything you have been quietly wishing for. And I hope I get to be part of every single wish.",
+        "There is still a little more to this story, so keep an eye on the door.",
+        "Happy birthday, my love.",
+        "Yours, always and endlessly,\nPuneet ♥"
       ],
       "continue": "Fold the letter"
     },
@@ -214,21 +246,21 @@
       "sub": "",
       "intro": [
         { "at": 1,  "text": "Birthdays are better with something to unwrap." },
-        { "at": 8,  "text": "This one arrived a little early, just so you could peek." }
+        { "at": 8,  "text": "This one arrived early, so you could peek. It's from me, with all my love." }
       ],
       "hint": "Tap the bow to open your parcel",
       "tag": "For Kamnaa",
-      "tag2": "open me ♥",
+      "tag2": "from Puneet ♥",
       "reveal": [
         { "at": 1,  "text": "A sleepy little deer who glows." },
-        { "at": 8,  "text": "To keep your cold nights warm, and your bedside table a little cuter. It's on its way." }
+        { "at": 8,  "text": "For your bedside table, so that even in the dark, a little light is always thinking of you. It's on its way." }
       ],
       "lampLabel": "Your sleepy night-light",
       "lampHint": "Tap the lamp to switch off the room lights",
       "next": "What else is coming?",
       "soon": [
         { "at": 1,  "text": "And that's only one of them." },
-        { "at": 8,  "text": "More parcels are on their way. No spoilers." }
+        { "at": 8,  "text": "More parcels are on their way, each one picked by me, thinking of you. No spoilers." }
       ],
       "boxes": [
         { "tag": "Soon ♥", "shush": "Shhh... no spoilers." },
@@ -237,7 +269,7 @@
       ],
       "earringsLine": [
         { "at": 0,  "text": "And of course... earrings." },
-        { "at": 7,  "text": "So many earrings." }
+        { "at": 7,  "text": "So many earrings. Because you deserve to sparkle." }
       ],
       "continue": "Almost midnight..."
     },
@@ -247,10 +279,11 @@
       "sub": "",
       "intro": [
         { "at": 1,  "text": "Listen. The whole world has gone quiet." },
-        { "at": 8,  "text": "The last few seconds of being twenty-three." }
+        { "at": 8,  "text": "The last few seconds of you being twenty-three." }
       ],
       "bell": [
-        { "at": 1,  "text": "It's the 19th." }
+        { "at": 1,  "text": "It's the 19th. Happy birthday, my love." },
+        { "at": 4,  "text": "I get to be the first one to say it." }
       ]
     },
 
@@ -259,13 +292,13 @@
       "sub": "",
       "intro": [
         { "at": 1,  "text": "Twenty-four. A fresh, brand-new year, with your name on it." },
-        { "at": 10, "text": "Close your eyes. Think of something you really want." }
+        { "at": 10, "text": "Close your eyes. Think of something you really want. (Make it a big one.)" }
       ],
       "hint": "Press and hold the button to blow out the candles",
       "button": "Hold to blow",
       "after": [
-        { "at": 1,  "text": "Happy Birthday, Kamnaa!" },
-        { "at": 9,  "text": "May every one of those wishes find its way to you." }
+        { "at": 1,  "text": "Happy Birthday, my love!" },
+        { "at": 9,  "text": "May every one of those wishes find its way to you. I'll spend my life helping them along." }
       ]
     },
 
@@ -273,21 +306,23 @@
       "title": "Happy Birthday, Kamnaa",
       "sub": "19 December 2026",
       "duration": 120,
+      "hint": "Tap the two of us ♥",
+      "hintAt": 62,
       "captions": [
         { "at": 2,   "text": "Happy birthday, Kamnaa." },
-        { "at": 11,  "text": "Twenty-four looks wonderful on you." },
-        { "at": 21,  "text": "Thank you for being the warmest thing about every winter." },
-        { "at": 33,  "text": "Whatever this year brings (mountains, rabbits, long walks, new earrings), I hope you meet it all with that same smile." },
-        { "at": 50,  "text": "I hope you are celebrated today the way you deserve: loudly, softly, and completely." },
-        { "at": 66,  "text": "There's more waiting for you. A few parcels. A lot of earrings. A lot of happiness." },
-        { "at": 82,  "text": "For now, let the snow keep falling and the sky keep sparkling." },
-        { "at": 96,  "text": "Be happy today. You have earned every bit of it." },
-        { "at": 108, "text": "Happy birthday. ♥" }
+        { "at": 11,  "text": "Twenty-four looks beautiful on you." },
+        { "at": 21,  "text": "Thank you for being the warmest thing about every winter, and every day in between." },
+        { "at": 33,  "text": "Thank you for the kisses on my cheek, the earrings I will never stop noticing, and the way your hand finds mine." },
+        { "at": 48,  "text": "This is our first birthday together. I promise it is the first of many, many, many." },
+        { "at": 62,  "text": "Every year, I will find a new way to celebrate you. Even if I have to build a whole winter again." },
+        { "at": 77,  "text": "I choose you today, tomorrow, and in every winter after that." },
+        { "at": 91,  "text": "I love you, Kamnaa. More than these fireworks could ever say." },
+        { "at": 104, "text": "Happy birthday, my love. ♥" }
       ],
-      "endTitle": "Kamnaa",
-      "endSub": "Happy 24th Birthday ♥",
+      "endTitle": "Kamnaa ♥ Puneet",
+      "endSub": "Happy 24th Birthday, my love",
       "endDate": "19 December 2026",
-      "endNote": "More surprises coming soon...",
+      "endNote": "Our first birthday together. The first of many ♥",
       "replay": "Watch again"
     }
   }
