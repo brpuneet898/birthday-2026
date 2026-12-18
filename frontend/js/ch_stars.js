@@ -1,4 +1,4 @@
-/* Chapter 6 - connect the stars in order: a heart, her initial, and the number 24. */
+/* Chapter 6 - connect the stars in order: a heart, K, P and infinity. */
 (function () {
   const K = window.K;
 
@@ -14,14 +14,20 @@
   const SHAPES = {
     heart: heart,
     K: () => [[[0.3, 0.1], [0.3, 0.5], [0.3, 0.9]], [[0.72, 0.1], [0.37, 0.5], [0.74, 0.9]]],
-    '24': () => [
-      [[0.04, 0.36], [0.1, 0.28], [0.2, 0.25], [0.3, 0.28], [0.36, 0.36], [0.33, 0.46], [0.05, 0.75], [0.4, 0.75]],
-      [[0.8, 0.25], [0.52, 0.62], [0.95, 0.62]], [[0.8, 0.33], [0.8, 0.78]],
-    ],
+    P: () => [[[0.3, 0.1], [0.3, 0.5], [0.3, 0.9]], [[0.3, 0.1], [0.58, 0.12], [0.72, 0.27], [0.6, 0.43], [0.3, 0.46]]],
+    inf: () => {
+      const pts = [];
+      for (let i = 0; i < 13; i++) {
+        const t = (i / 12) * Math.PI * 2, d = 1 + Math.pow(Math.sin(t), 2);
+        pts.push([0.5 + (Math.cos(t) / d) * 0.48, 0.5 + ((Math.sin(t) * Math.cos(t)) / d) * 0.62]);
+      }
+      return [pts];
+    },
   };
+  const CLOSED = { heart: 1, inf: 1 };   // first star is repeated at the end
 
   K.chapters.stars = {
-    est: 160, mood: 'wonder', bg: 'sky',
+    est: 135, mood: 'wonder', bg: 'sky',
     async run(S, stage) {
       const cv = K.canvas(stage, 'full-canvas game-canvas');
       const note = K.el('div', 'star-note', '', stage);
@@ -71,7 +77,7 @@
           puz.order.forEach((o, i) => {
             if (o.got) return; const q = toPx(o.p);
             c.fillStyle = i === puz.next ? 'rgba(255,255,255,.95)' : 'rgba(200,220,255,.5)';
-            const dup = puz.name === 'heart' && i === puz.order.length - 1;
+            const dup = CLOSED[puz.name] && i === puz.order.length - 1;
             c.fillText(String(i + 1), q.x + (dup ? -19 : 17), q.y + (dup ? 19 : -17));
           });
           c.restore();
@@ -110,7 +116,7 @@
         K.ui.hint('');
         K.audio.sparkle();
         note.textContent = def.done; note.classList.add('on');
-        for (let i = 0; i < 60; i++) { const q = toPx(K.pick(puz.order).p), a = K.rand(0, 6.3), s = K.rand(30, 120); P.emit({ x: q.x, y: q.y, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 20, life: K.rand(1, 2), size: K.rand(1, 2.8), kind: 'dot', color: K.pick([K.COLORS.gold, K.COLORS.pink, K.COLORS.ice]), drag: 0.97, twinkle: 9 }); }
+        for (let i = 0; i < 60; i++) { const q = toPx(K.pick(puz.order).p), a = K.rand(0, 6.3), s = K.rand(30, 120); P.emit({ x: q.x, y: q.y, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 20, life: K.rand(1, 2), size: K.rand(1, 2.8), kind: 'dot', color: K.pick([K.COLORS.gold, K.COLORS.pink, K.COLORS.rose]), drag: 0.97, twinkle: 9 }); }
         await K.sleep(6000);
         note.classList.remove('on');
         for (let f = 1; f >= 0; f -= 0.08) { puz.fade = f; await K.sleep(40); }

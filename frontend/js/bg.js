@@ -4,19 +4,19 @@
   const K = window.K;
   const cv = K.$('bg'), ctx = cv.getContext('2d');
   let W = 0, H = 0, dpr = 1, t = 0, scene = 'night';
-  let stars = [], flakes = [], bokeh = [], smoke = [], layers = {}, grads = {}, cot = null;
+  let stars = [], flakes = [], hearts = [], bokeh = [], smoke = [], layers = {}, grads = {}, cot = null;
 
   const bg = (K.bg = {
-    cfg: { aurora: 0.8, snow: 1, stars: 1, wind: 0, pan: 0, moon: 1, dark: 0, speed: 1 },
+    cfg: { aurora: 0.8, snow: 1, stars: 1, wind: 0, pan: 0, moon: 1, dark: 0, speed: 1, hearts: 0.6 },
     horizon: 0, t: 0,
   });
 
   const SCENES = {
-    night: { sky: ['#040920', '#0c1a4b', '#2a3a74'], moon: 1, aurora: 0.85, snow: 1, layers: 'village', stars: 1 },
-    sky:   { sky: ['#030719', '#091540', '#1d2b66'], moon: 0, aurora: 0.55, snow: 0.7, layers: 'low', stars: 1.3 },
-    lake:  { sky: ['#030719', '#0a1744', '#243575'], moon: 0.6, aurora: 0.5, snow: 0.35, layers: 'lake', stars: 1.2 },
-    warm:  { sky: ['#100c24', '#231338', '#4d2338'], moon: 0, aurora: 0, snow: 0.6, layers: 'none', stars: 0.3 },
-    dim:   { sky: ['#02040f', '#070d26', '#141c47'], moon: 0, aurora: 0.25, snow: 0.8, layers: 'low', stars: 1 },
+    night: { sky: ['#060822', '#151650', '#4b2d7a'], moon: 1, aurora: 0.85, snow: 1, layers: 'village', stars: 1, hearts: 0.5 },
+    sky:   { sky: ['#050720', '#130f48', '#3a2472'], moon: 0, aurora: 0.55, snow: 0.7, layers: 'low', stars: 1.3, hearts: 0.7 },
+    lake:  { sky: ['#050720', '#150f4a', '#3f2a7c'], moon: 0.6, aurora: 0.5, snow: 0.35, layers: 'lake', stars: 1.2, hearts: 0.9 },
+    warm:  { sky: ['#14092a', '#2c1240', '#5e2342'], moon: 0, aurora: 0, snow: 0.6, layers: 'none', stars: 0.3, hearts: 1 },
+    dim:   { sky: ['#03030f', '#0b0a2a', '#2a1a55'], moon: 0, aurora: 0.25, snow: 0.8, layers: 'low', stars: 1, hearts: 0.4 },
   };
 
   function mulberry(a) { return function () { a |= 0; a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
@@ -100,7 +100,11 @@
     const r = mulberry(77); stars = [];
     for (let i = 0; i < 320; i++) stars.push({ x: r(), y: Math.pow(r(), 1.4) * 0.8, s: r() * 1.4 + 0.3, p: r() * 6.28, sp: r() * 1.5 + 0.4, b: r() * 0.6 + 0.4 });
     flakes = []; for (let i = 0; i < 260; i++) flakes.push(newFlake(true));
+    hearts = []; for (let i = 0; i < 22; i++) hearts.push(newHeart(true));
     bokeh = []; for (let i = 0; i < 28; i++) bokeh.push({ x: Math.random(), y: Math.random(), r: K.rand(18, 70), vx: K.rand(-0.004, 0.004), vy: K.rand(-0.01, -0.002), a: K.rand(0.05, 0.2), h: K.pick([32, 40, 345, 20]) });
+  }
+  function newHeart(init) {
+    return { x: Math.random(), y: init ? Math.random() * 1.1 : 1.08, s: K.rand(6, 17), vy: K.rand(0.012, 0.03), ph: Math.random() * 6.28, sw: K.rand(10, 30), a: K.rand(0.14, 0.4) };
   }
   function newFlake(init) {
     const z = Math.random();
@@ -114,14 +118,14 @@
     flakes.forEach((f) => { f.x = Math.random() * W; });
   }
 
-  bg.set = (name) => { if (!SCENES[name]) name = 'night'; scene = name; const S = SCENES[name]; Object.assign(bg.cfg, { aurora: S.aurora, snow: S.snow, stars: S.stars, moon: S.moon, dark: 0, wind: 0, pan: 0 }); smoke = []; build(); };
+  bg.set = (name) => { if (!SCENES[name]) name = 'night'; scene = name; const S = SCENES[name]; Object.assign(bg.cfg, { aurora: S.aurora, snow: S.snow, stars: S.stars, moon: S.moon, hearts: S.hearts, dark: 0, wind: 0, pan: 0 }); smoke = []; build(); };
   bg.size = () => ({ W, H });
 
   /* ---------- drawing ---------- */
   function drawAurora(a) {
     if (a <= 0.02) return;
     ctx.save(); ctx.globalCompositeOperation = 'lighter';
-    const rib = [{ c: [90, 255, 190], y: 0.2, p: 0 }, { c: [110, 160, 255], y: 0.28, p: 2 }, { c: [220, 120, 255], y: 0.14, p: 4 }];
+    const rib = [{ c: [255, 140, 190], y: 0.2, p: 0 }, { c: [140, 150, 255], y: 0.28, p: 2 }, { c: [230, 120, 255], y: 0.14, p: 4 }];
     rib.forEach((r, ri) => {
       const base = H * r.y, amp = H * 0.06, hh = H * (0.2 + 0.04 * ri);
       const g = ctx.createLinearGradient(0, base - amp, 0, base + hh + amp);
@@ -213,6 +217,18 @@
       if (f.r < 1.6) ctx.fillRect(f.x, f.y, f.r * 1.4, f.r * 1.4); else { ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.3); ctx.fill(); }
     }
     ctx.globalAlpha = 1;
+    // little hearts drifting up through the snow
+    const hn = Math.floor(hearts.length * Math.min(1, cfg.hearts / 1)), hcols = ['255,120,160', '255,170,200', '255,200,150'];
+    ctx.save(); ctx.globalCompositeOperation = 'lighter';
+    for (let i = 0; i < hn; i++) {
+      const h = hearts[i]; h.y -= h.vy * dt;
+      if (h.y < -0.08) Object.assign(h, newHeart(false));
+      const hx = h.x * W + Math.sin(t * 0.5 + h.ph) * h.sw, hy = h.y * H, col = hcols[i % 3], fa = h.a * Math.min(1, h.y * 5, (1.1 - h.y) * 6);
+      const g = ctx.createRadialGradient(hx, hy, 0, hx, hy, h.s * 2.6); g.addColorStop(0, `rgba(${col},${fa * 0.45})`); g.addColorStop(1, `rgba(${col},0)`);
+      ctx.fillStyle = g; ctx.fillRect(hx - h.s * 2.6, hy - h.s * 2.6, h.s * 5.2, h.s * 5.2);
+      ctx.fillStyle = `rgba(${col},${Math.max(0, fa)})`; K.heartPath(ctx, hx, hy, h.s); ctx.fill();
+    }
+    ctx.restore();
     ctx.fillStyle = grads.vig; ctx.fillRect(0, 0, W, H);
     if (cfg.dark > 0) { ctx.fillStyle = `rgba(1,3,12,${cfg.dark})`; ctx.fillRect(0, 0, W, H); }
   }

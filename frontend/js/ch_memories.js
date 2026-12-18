@@ -1,4 +1,4 @@
-/* Chapter 5 - photos hung on a string of fairy lights. Tap each to look closer, then they become a scrapbook. */
+/* Chapter 6 - photos hung on a string of fairy lights. Tap each to look closer, then they become a scrapbook. */
 (function () {
   const K = window.K;
   const lineY = (t) => 8 + 28 * t * (1 - t);          // matches the svg quadratic curve (in % of height)
@@ -7,7 +7,7 @@
     est: 200, mood: 'warm', bg: 'warm',
     async run(S, stage) {
       stage.classList.add('ch-memories');
-      const wall = K.el('div', 'string-wall', '', stage);
+      const wall = K.el('div', 'string-wall n' + S.photos.length, '', stage);
       wall.innerHTML = '<svg viewBox="0 0 100 100" preserveAspectRatio="none" class="string-svg"><path d="M0 8 Q50 22 100 8" fill="none" vector-effect="non-scaling-stroke"/></svg>';
       // fairy lights along the string
       const n = 14;
@@ -55,7 +55,7 @@
       await K.sleep(900); wall.remove();
       K.ui.caption('');
       const sc = S.scrapbook;
-      const board = K.el('div', 'scrapbook', '', stage);
+      const board = K.el('div', 'scrapbook n' + photos.length, '', stage);
       board.innerHTML = `<h2 class="scrap-title">${sc.title}</h2><div class="scrap-row"></div>
         <span class="deco d1">❄</span><span class="deco d2">♥</span><span class="deco d3">✦</span><span class="deco d4">❄</span><span class="deco d5">✦</span><span class="deco d6">♥</span>`;
       const row = board.querySelector('.scrap-row');

@@ -1,11 +1,11 @@
 /* The director: loads the story, plays the chapters one after another, keeps the little clock moving.
    Dev tip: after pressing Begin the show starts at the beginning. Add a hash to start elsewhere, e.g.
-   http://127.0.0.1:8000/#earrings   (window, night, snow, childhood, memories, stars, earrings,
-                                     lantern, letter, gifts, midnight, cake, finale) */
+   http://127.0.0.1:8000/#meet   (window, night, snow, childhood, meet, memories, stars, pairs,
+                                  lantern, letter, gifts, midnight, cake, finale) */
 (function () {
   const K = window.K, $ = K.$;
   K.stage.el = $('stage');
-  const ORDER = ['window', 'night', 'snow', 'childhood', 'memories', 'stars', 'earrings', 'lantern', 'letter', 'gifts', 'midnight', 'cake', 'finale'];
+  const ORDER = ['window', 'night', 'snow', 'childhood', 'meet', 'memories', 'stars', 'pairs', 'lantern', 'letter', 'gifts', 'midnight', 'cake', 'finale'];
 
   /* ---------- the little story clock (9 PM -> midnight) ---------- */
   K.clock = {
@@ -49,7 +49,8 @@
     catch (e) { $('welcome-sub').textContent = 'Please open this page through the server (see README).'; return; }
     $('welcome-title').textContent = story.title; $('welcome-sub').textContent = story.subtitle;
     $('welcome-eyebrow').textContent = story.welcome.eyebrow; $('welcome-tiny').textContent = story.welcome.tiny; $('enter-btn').textContent = story.welcome.button;
-    K.bg.set('night'); K.audio.setMood('night');
+    K.bg.set('night'); K.audio.setMood('tender');
+    $('welcome-duo').innerHTML = K.duo({ h: 'clamp(110px, 21vh, 210px)' });
 
     await new Promise((r) => { $('enter-btn').onclick = r; });
     K.audio.start();

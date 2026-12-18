@@ -46,12 +46,14 @@
       K.clock.set(0, '19 Dec');
       K.bg.cfg.snow = 1.1; K.bg.cfg.aurora = 0.9; K.bg.cfg.stars = 1.5;
       K.ui.caption(S.bell[0].text);
+      const bell2 = S.bell[1];
       const date = K.el('div', 'midnight-date', '<span>19 December</span>', stage); setTimeout(() => date.classList.add('on'), 100);
       for (let i = 0; i < 12; i++) {
         K.audio.bell();
         for (let j = 0; j < 16; j++) { const a = K.rand(-3, 0), sp = K.rand(120, 460); P.emit({ x: fx.w * K.rand(0.2, 0.8), y: fx.h * 0.95, vx: Math.cos(a) * sp * 0.3, vy: -sp * K.rand(0.8, 1.7), g: 260, drag: 0.985, life: K.rand(2, 4), size: K.rand(3, 6), kind: 'confetti', color: K.pick([K.COLORS.gold, K.COLORS.pink, K.COLORS.ice, K.COLORS.white]), add: false, rot: K.rand(0, 6), vr: K.rand(-6, 6) }); }
         await K.sleep(1250);
-        if (i === 4) K.ui.caption('');
+        if (i === 3 && bell2) K.ui.caption(bell2.text);
+        if (i === 8) K.ui.caption('');
       }
       await K.sleep(1800);
       L.stop();
