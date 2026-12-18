@@ -1,0 +1,17 @@
+# python
+env/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.log
+
+# tooling folder created by a VS Code extension
+.github/modernize/
+
+# editor / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
