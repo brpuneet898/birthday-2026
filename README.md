@@ -26,7 +26,7 @@ A little illustrated boy (Puneet) and girl (Kamnaa) appear throughout (`frontend
 |---|---------|--------------|
 | 1 | The Night Before | wipe a frosted window to see the snowy night |
 | 2 | Once Upon a Winter | cinematic village scene: the girl, the boy, two roads that meet, "19 · 12 · 2002" |
-| 3 | Twenty-Four Reasons | **game:** catch 24 glowing snowflakes, each carries a reason he loves her |
+| 3 | Twenty-Four Reasons | game: catch 24 glowing snowflakes, each carries a reason he loves her |
 | 4 | Before Me | the childhood photo develops like a polaroid, 24 lights switch on |
 | 5 | Meet in the Middle | **game:** tap floating hearts, each one brings the boy and girl a step closer until they hug |
 | 6 | Our Little Moments | the six couple photos on a string of fairy lights (tap each one), then a scrapbook |
